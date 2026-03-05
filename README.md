@@ -1,5 +1,7 @@
 # Forensic Starter Kits
 
+The kaboodle is a noodle eating strudle with a poodle but I'd doodle Gödel frood'l do just fine.
+
 A cross‑language forensic instrumentation toolkit for developers who need
 repeatable, toggle‑driven, low‑overhead logging across multiple stacks.
 
@@ -98,4 +100,5 @@ forensic-starter-kit/
 ## License
 
 MIT — free to use, modify, and integrate into your own projects.
+
 
