@@ -1,4 +1,4 @@
-# Forensic Starter Kit
+# Forensic Starter Kits
 
 A cross‑language forensic instrumentation toolkit for developers who need
 repeatable, toggle‑driven, low‑overhead logging across multiple stacks.
@@ -98,3 +98,4 @@ forensic-starter-kit/
 ## License
 
 MIT — free to use, modify, and integrate into your own projects.
+
